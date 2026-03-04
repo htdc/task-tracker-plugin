@@ -1,0 +1,6 @@
+{
+  "name": "task-tracker",
+  "version": "1.0.0",
+  "description": "Set up a personal task tracker dashboard with Flask server, interactive HTML dashboard, and Excel backend.",
+  "author": "htdc"
+}
